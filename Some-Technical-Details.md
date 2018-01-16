@@ -28,3 +28,5 @@ So, eventually, you get base Managed Solution with required SiteMap customizatio
 The PowerShell project also contains couple other scripts which could assist you with automatic solutions imports (as needed, Managed or Unmanaged ones).
 
 ![image](Images/SolutionProject_01.png)
+
+Note: _you must install [Microsoft.Xrm.Data.PowerShell](https://github.com/seanmcne/Microsoft.Xrm.Data.PowerShell) module before running scripts in this project_.
