@@ -157,6 +157,8 @@ Note: if you create your own template, _the Display Name of you custom template 
 
 ![MultSelect Control on Form](Images/Configuration_25.png)
 
+_NOTE:_ if you want to use Selectize.js control, please select "pavelkh_/html/templates/selectize_01.html" template.
+
 Finally, specify how many rows the control should occupy:
 
 ![MultSelect Control on Form](Images/Configuration_26.png)
