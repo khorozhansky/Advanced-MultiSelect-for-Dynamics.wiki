@@ -17,6 +17,7 @@ Wait a little, and you have the sample data installed:
 
 Now you can open an Account or Contact record, switch to the "AdvancedMultiSelect DEMO Form" form and you will find the multi-select controls on the form. Here is how the demo Account form looks:
 
+![MultSelect Control on Form](Images/Demo_03.png)
 ![MultSelect Control on Form](Images/Demo_02.png)
 
 Security note: _if you want to check the **Demo Solution** with a none-admin user, take care of giving appropriate permissions (for the custom "Interest" entity) to any of the user's security role._ 
